@@ -18,8 +18,8 @@ const allowedOrigins = [
   "http://localhost:5173",
   "http://localhost:5174",
   "http://localhost:5175",
-  "https://aura-drape-clinet.vercel.app/",
-  "https://aura-drape-clinet.vercel.app"
+  "fashion-verse-zeta.vercel.app",
+
 ];
 
 app.use(
