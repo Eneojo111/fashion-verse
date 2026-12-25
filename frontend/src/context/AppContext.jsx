@@ -12,7 +12,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 const AppContext = createContext();
 
-const BASE_URL = "https://auradrape.onrender.com";
+const BASE_URL = "https://fashion-verse.onrender.com";
 
 export const AppProvider = ({ children }) => {
   const [user, setUser] = useState(null);
